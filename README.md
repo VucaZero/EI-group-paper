@@ -1,4 +1,6 @@
-# Embodied Intelligence Literature Repository
+# EI-group-paper
+
+Shared literature notes for embodied intelligence, embodied navigation, and related research.
 
 本仓库用于具身智能研究小组共同维护文献阅读笔记。核心目标不是简单堆论文列表，而是形成一个可检索、可比较、可复用的研究知识库，帮助成员快速了解具身导航及相关方向的研究脉络、经典方法、最新进展、开源资源和可复现性情况。
 
