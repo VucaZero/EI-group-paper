@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python notebooks or helper scripts may appear later
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local exports
+*.tmp
+*.log
+exports/
+
+# Sensitive local notes
+private/
+secrets/
+*.env
